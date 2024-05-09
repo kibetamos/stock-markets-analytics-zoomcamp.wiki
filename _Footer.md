@@ -1,1 +1,1 @@
-Kibetamos - stock market analysis
+kibetamos - stock market analysis
